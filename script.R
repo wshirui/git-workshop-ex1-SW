@@ -4,5 +4,8 @@
 # Moot analysis
 library(mgcv)
 
+# Loading the model
 dat <- mtcars
-gam(formula = disp-mpg, data = mtcars)
+
+# Simple gam model
+model_disp_mpg <- gam(formula = disp-mpg, data = mtcars)
