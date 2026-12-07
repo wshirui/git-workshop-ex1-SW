@@ -15,6 +15,6 @@ summary(model_disp_mpg)
 # plot the results
 png("model_disp_mpg_fig.png")
 plot.gam(model_disp_mpg)
-title("smooth model of disp~s(mpg)")
+title("Smooth model of disp~s(mpg)")
 dev.off()
 
