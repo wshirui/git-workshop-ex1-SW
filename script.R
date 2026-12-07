@@ -5,3 +5,4 @@
 library(mgcv)
 
 dat <- mtcars
+gam(formula = disp-mpg, data = mtcars)
